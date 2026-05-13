@@ -1,0 +1,14 @@
+[Header]
+Mask=*.src;*.vw;*.sl;*.dg;*.rv;*.bp;*.pkg;*.wo;*.dd;*.inc;*.tpl;*.dfo;*.asp;*.asa;*.html;*.css;*.js
+Active=0
+SubDirectories=1
+WholeWordOnly=0
+RegularExpression=0
+SearchWhere=0
+Location=C:\Users\usuario\Downloads\FutbolWebFernando\IdeSrc\usuario_FindInFiles.dsk
+[C:\Users\usuario\Downloads\FutbolWebFernando\AppSrc]
+IsEnabled=1
+[C:\Users\usuario\Downloads\FutbolWebFernando\DDSrc]
+IsEnabled=1
+[C:\Users\usuario\Downloads\FutbolWebFernando\AppHtml]
+IsEnabled=1
